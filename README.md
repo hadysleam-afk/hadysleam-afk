@@ -1,21 +1,71 @@
-![Hady Sleam - Backend Developer](https://yt3.googleusercontent.com/TIKT0gxFkYv1MRWgnwR-opU2KYQvHdz6iLPjVncsU2zGvuV75OY6AXPuwp2boVXvzOZYawpwRQ=w2560)
+<h1 align="center">Hady Sleam</h1>
 
-# 💫 About Me:
-**Backend developer** and third-year Physics & Computer Science student at the Faculty of Science, Zagazig University.
+<p align="center">
+  <b>Full-stack developer</b> — Node.js · TypeScript · Laravel · SQL · Python<br>
+  I build Arabic-first products: real APIs, real databases, interfaces that say what is real and what is demo.
+</p>
 
-I build server-side applications: REST APIs with Node.js/Express and PHP/Laravel, SQL database design, authentication, and ORM workflows with Prisma. I also work with React and TypeScript on the frontend, and with Python, FastAPI and Docker for services and deployment.
+<p align="center">
+  <a href="https://hady-portfolio.pages.dev"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/hady-sleam/">LinkedIn</a> ·
+  <a href="https://www.youtube.com/@HadyBuilds">YouTube</a> ·
+  <a href="mailto:hadysleam@gmail.com">Email</a>
+</p>
 
-Open to backend internships and junior backend roles.
+---
 
-## 🚀 Featured Project:
-### [SolarMind AI](https://github.com/hadysleam-afk/SolarMind)
-A full-stack solar panel inspection and PV physics platform. Node/Express/Prisma REST API, React + TypeScript web client (English and Arabic), and a FastAPI/PyTorch service. Image classification currently runs in demo mode until model weights are added.
+I am a Physics and Computer Science student and a full-stack developer with a backend focus. Most of what is here is built for a real user in mind: a pharmacy that has to stop losing money on expiring stock, a property manager who has outgrown a spreadsheet, a student who plans the week in Arabic on a phone.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hady-sleam/) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201008236359?text=Hi)
+Every project below is public, runs on free hosting, and has a live link you can open right now. The README of each repository states plainly what is real, what is simulated, and what is still missing.
 
-# 💻 Tech Stack:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+## Featured projects
 
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=hadysleam-afk&theme=dark&hide_border=false)
+### [SolarMind AI](https://github.com/hadysleam-afk/SolarMind) · [live demo](https://solarmind-web-85gt.onrender.com)
+A solar operations platform that pairs panel-image inspection with real photovoltaic physics, so a visual defect is tied to the electrical loss it actually causes. React + TypeScript, a Node/Express/Prisma API, a FastAPI physics service and PostgreSQL.
+
+![SolarMind dashboard](https://raw.githubusercontent.com/hadysleam-afk/SolarMind/main/docs/screenshots/dashboard.png)
+
+### [Rental Ops · إيجار](https://github.com/hadysleam-afk/rental-ops) · [live demo](https://rental-ops-demo.onrender.com)
+Rental property management for multi-branch landlords: contracts that generate their own payment schedule, rent collection, arrears, expenses, per-branch reports, four enforced roles and an audit log. Hono + TypeScript on Node, React 19, SQLite — the same code runs on Cloudflare Workers with D1.
+
+![Rental Ops sign-in](https://raw.githubusercontent.com/hadysleam-afk/rental-ops/main/docs/screenshots/login.png)
+
+### [PharmaCare](https://github.com/hadysleam-afk/pharmacare) · [live demo](https://pharmacare-demo.onrender.com)
+Arabic pharmacy management and point of sale: stock by batch with expiry dates, first-expiry-first selling, returns, suppliers, purchase invoices, reports and role-based users. Node.js with the built-in SQLite driver and **zero npm dependencies**.
+
+![PharmaCare dashboard](https://raw.githubusercontent.com/hadysleam-afk/pharmacare/main/docs/screenshots/dashboard.png)
+
+### [Qawem · قاوم](https://github.com/hadysleam-afk/qawem) · [live demo](https://qawem-main.pages.dev)
+An Arabic RTL weekly planner that installs as a PWA, keeps every user's plan on the server and opens offline: accounts, a full week from Saturday, daily suggestions, a stats page and a week export as an image. Node.js + PostgreSQL, hand-written front end.
+
+![Qawem](https://raw.githubusercontent.com/hadysleam-afk/qawem/main/docs/screenshots/login.png)
+
+### [Mutqan · قاوم بجد](https://github.com/hadysleam-afk/mutqan) · [live app](https://qawem-bgad.pages.dev)
+A Qur'an memorization tracker shaped like the mushaf: all 604 Madinah-mushaf pages, a rating under each page, and progress as a percentage of the whole Qur'an. React + Vite, ratings kept on the device, no accounts.
+
+![Mutqan](https://raw.githubusercontent.com/hadysleam-afk/mutqan/main/docs/screenshots/home.png)
+
+### [Nakheel · نخيل](https://github.com/hadysleam-afk/salla-theme-nakheel) · [live preview](https://nakheel-theme-preview.onrender.com)
+An Arabic-first storefront theme for Salla stores: RTL from the first line, merchant-configurable sections, Salla's own cart and checkout components, and complete loading, empty and error states. Twig, plain CSS and an esbuild bundle.
+
+![Nakheel storefront](https://raw.githubusercontent.com/hadysleam-afk/salla-theme-nakheel/main/docs/screenshots/home.png)
+
+## More
+
+- **[Meena · مِينا](https://github.com/hadysleam-afk/meena-port)** — port, vessel, container and cargo management with an import-compliance screen and PostgreSQL Row Level Security on every table.
+- **[Naqaa · نقاء](https://github.com/hadysleam-afk/naqaa-laundry)** — laundry management: orders, statuses, printed receipts, monthly statements and daily reports.
+- **[Expiry Tracker · صلاحيات](https://github.com/hadysleam-afk/expiry-tracker)** — pharmacy expiry board: what expires soon, what is already lost, and the supplier return list.
+- **[WhatsApp Store Assistant](https://github.com/hadysleam-afk/hady-store-bot)** — an Arabic sales bot for a small store, with a Meta Cloud API adapter and a local chat to try it.
+- **[Mini Reddit](https://github.com/hadysleam-afk/mini-reddit)** — a Laravel community platform: communities, posts, comments, likes and policy-based authorisation.
+
+## What I am working on now
+
+**SolarMind's computer-vision model.** The platform, the API and the physics engine are done; the panel-image classifier is still being trained and evaluated, so the app labels its predictions as demo results until real weights ship with a reproducible evaluation.
+
+## Stack
+
+`Node.js` · `TypeScript` · `Express` · `Hono` · `Laravel` · `PHP` · `Python` · `FastAPI` · `React` · `PostgreSQL` · `SQLite` · `Prisma` · `Docker` · `Cloudflare Workers` · `Git`
+
+---
+
+<sub>Arabic is the product language in most of these projects, not a translation layer — the RTL layouts, the weekday order and the wording are designed that way from the start.</sub>
