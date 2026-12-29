@@ -20,7 +20,7 @@ Every project below is public, runs on free hosting, and has a live link you can
 
 ## Featured projects
 
-### [SolarMind AI](https://github.com/hadysleam-afk/SolarMind) · [live demo](https://solarmind-web-85gt.onrender.com)
+### [SolarMind AI](https://github.com/hadysleam-afk/SolarMind) · [live demo](https://solarmind-virid.vercel.app)
 A solar operations platform that pairs panel-image inspection with real photovoltaic physics, so a visual defect is tied to the electrical loss it actually causes. React + TypeScript, a Node/Express/Prisma API, a FastAPI physics service and PostgreSQL.
 
 ![SolarMind dashboard](https://raw.githubusercontent.com/hadysleam-afk/SolarMind/main/docs/screenshots/dashboard.png)
