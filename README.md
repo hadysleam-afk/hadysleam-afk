@@ -30,7 +30,7 @@ Rental property management for multi-branch landlords: contracts that generate t
 
 ![Rental Ops sign-in](https://raw.githubusercontent.com/hadysleam-afk/rental-ops/main/docs/screenshots/login.png)
 
-### [PharmaCare](https://github.com/hadysleam-afk/pharmacare) · [live demo](https://pharmacare-demo.onrender.com)
+### [PharmaCare](https://github.com/hadysleam-afk/pharmacare) · [live demo](https://pharmacare-demo-one.vercel.app)
 Arabic pharmacy management and point of sale: stock by batch with expiry dates, first-expiry-first selling, returns, suppliers, purchase invoices, reports and role-based users. Node.js with the built-in SQLite driver and **zero npm dependencies**.
 
 ![PharmaCare dashboard](https://raw.githubusercontent.com/hadysleam-afk/pharmacare/main/docs/screenshots/dashboard.png)
